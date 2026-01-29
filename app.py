@@ -1,10 +1,10 @@
-from calc_func import do_add, do_subtract
+from calc_func import do_add, do_subtract, do_division
 from multiplication import do_multiply
 
 def main():
 
     print("Welcome to the Calculator App")
-    print("Select the function of given option\n1. Addition\n2. Subtraction\n3. Multiplication")
+    print("Select the function of given option\n1. Addition\n2. Subtraction\n3. Multiplication\n4. Division")
 
     choice = input("Choice function: ")
 
@@ -20,6 +20,9 @@ def main():
     elif choice == "3":
         result = do_multiply(a, b)
         print(f"The result of multiplication is: {result}")
+    elif choice == "4":
+        result = do_division(a, b)
+        print(f"The result of division is: {result}")
     else:
         print("Invalid choice. Please try again.")
 
