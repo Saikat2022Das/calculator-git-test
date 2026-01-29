@@ -1,5 +1,6 @@
 from calc_func import do_add, do_subtract, do_division
 from multiplication import do_multiply
+from area import calculate_area_rectangle
 
 def main():
 
